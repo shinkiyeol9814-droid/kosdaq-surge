@@ -233,3 +233,28 @@ footer { margin-top: 18px; font-size: .75rem; color: var(--faint); line-height: 
   td.name .cd, td.name .mk { display: none; }
   td.name .news { max-width: 140px; }
 }
+
+/* 임베드(StkButler 안)에서 ?theme=light로 라이트를 강제 */
+:root[data-theme="light"] {
+    --bg: #f6f7f9;
+    --panel: #ffffff;
+    --panel-2: #f0f2f5;
+    --line: #e2e5ea;
+    --text: #171a1f;
+    --muted: #5f6875;
+    --faint: #9aa2ae;
+    --accent: #c98a00;
+    --down: #1565c0;
+    --pill-1: rgba(239, 83, 80, 0.14);
+    --pill-1-text: #c62828;
+    --pill-2: rgba(239, 83, 80, 0.7);
+    color-scheme: light;
+}
+:root[data-theme="light"] .sheet {
+    --sh-bg: #fff; --sh-text: #111; --sh-line: #c9d1dc; --sh-th: #1f2a3a; --sh-nm: #f2f4f7; --sh-tint: #fdf0ef;
+    --sh-yel: #fff0b3; --sh-yel-text: #111; --sh-yel-up: #d32f2f; --sh-pur: #e6dcf5; --sh-mint: #7fe3c3; --sh-foot: #555;
+    --s-up: #d32f2f; --s-down: #1565c0;
+}
+/* 임베드 모드: StkButler 좌측 메뉴가 화면 전환을 맡으므로 머리글·화면 탭을 숨긴다 */
+.embed header.top, .embed #views { display: none !important; }
+.embed main { padding-top: 12px; }
