@@ -234,7 +234,7 @@ footer { margin-top: 18px; font-size: .75rem; color: var(--faint); line-height: 
   td.name .news { max-width: 140px; }
 }
 
-/* 임베드(StkButler 안)에서 ?theme=light로 라이트를 강제 */
+/* 임베드(Stkler 안)에서 ?theme=light로 라이트를 강제 */
 :root[data-theme="light"] {
     --bg: #f6f7f9;
     --panel: #ffffff;
@@ -255,6 +255,6 @@ footer { margin-top: 18px; font-size: .75rem; color: var(--faint); line-height: 
     --sh-yel: #fff0b3; --sh-yel-text: #111; --sh-yel-up: #d32f2f; --sh-pur: #e6dcf5; --sh-mint: #7fe3c3; --sh-foot: #555;
     --s-up: #d32f2f; --s-down: #1565c0;
 }
-/* 임베드 모드: StkButler 좌측 메뉴가 화면 전환을 맡으므로 머리글·화면 탭을 숨긴다 */
+/* 임베드 모드: Stkler 좌측 메뉴가 화면 전환을 맡으므로 머리글·화면 탭을 숨긴다 */
 .embed header.top, .embed #views { display: none !important; }
 .embed main { padding-top: 12px; }
